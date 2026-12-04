@@ -56,8 +56,7 @@ One rainy afternoon, Maya found an old notebook hidden in the back of her grandf
 
 ### The output the job produced
 
-Paste the contents of your output file here.
-
+```
 the	14
 Maya	4
 with	3
@@ -166,7 +165,7 @@ forgotten	1
 maps,	1
 rebuilding	1
 
-```
+
 
 ```
 
